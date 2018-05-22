@@ -62,7 +62,6 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
 
        i. rules are not callback functions
        ii. solver not found
-       iii. 
 
     c. Getting help
 
