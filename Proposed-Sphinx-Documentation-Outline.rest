@@ -21,6 +21,7 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
 
    a. SolverFactory
    b. `pyomo solve` command
+   c. List of supported solvers
 
 6. Working with ConcreteModels
 
@@ -53,7 +54,23 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
    e. MPEC
 
 9. Tutorial Examples
-10. Advanced Topics
+
+10. Debugging your model, FAQ, and getting help
+
+    a. How to interrogate a Pyomo model (tee=True, report timing, pprint, display, interactive Python and dir,  etc.)
+    b. FAQ
+
+       i. rules are not callback functions
+       ii. solver not found
+       iii. 
+
+    c. Getting help
+
+       i. Pyomo forum
+       ii. Stack Overflow
+       iii. Issues and PRs on Github
+
+11. Advanced Topics
 
     a. Kernel
     b. Persistent Solvers
@@ -64,12 +81,12 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
     g. External functions
     h. Decorator notation for components with rules
 
-11. Developer Design Reference
+12. Developer Design Reference
 
     a. Pyomo Expressions
     b. Solver Interfaces
 
-12. API Reference
+13. API Reference
 
     a. Expression Reference
     b. AML Library Reference
@@ -78,16 +95,16 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
     e. Solver Interfaces
     f. Third-Party Contributions
 
-13. Contributing to Pyomo
+14. Contributing to Pyomo
 
     a. Including external packages
     b. Distributing contributed packages with Pyomo
     c. Opening a PR: expectations and requirements
 
-14. Pyomo Standards and Management Process
+15. Pyomo Standards and Software Management Process
 
     a. PR review process
     b. Issue resolution
     c. Coding standards
 
-15. Bibliography
+16. Bibliography
