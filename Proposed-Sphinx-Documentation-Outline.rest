@@ -55,6 +55,9 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
 
 9. Tutorial Examples
 
+   a. Link to Pyomo Gallery
+   b. Link to notebooks from Jeff Kantor (?)
+
 10. Debugging your model, FAQ, and getting help
 
     a. How to interrogate a Pyomo model (tee=True, report timing, pprint, display, interactive Python and dir,  etc.)
