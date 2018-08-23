@@ -1,6 +1,9 @@
 This is a temporary wiki page for developers to see/edit the proposed new Sphinx documentation outline
 
-1. Installation
+Sections needing editing are marked with *
+Sections needing to be written are marked with ** 
+
+1. Installation 
 2. Citing Pyomo
 3. Pyomo Overview
 
@@ -8,7 +11,7 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
    b. Overview of modeling components and processes
    c. Abstract Versus Concrete Models 
 
-4. Pyomo modeling components
+4. Pyomo modeling components * (remove spy dependencies; other edits would be helpful)
 
    a. Sets
    b. Parameters
@@ -17,15 +20,15 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
    e. Expressions
    f. Suffixes
 
-5. Solving Pyomo models
+5. Solving Pyomo models * (remove spy dependencies; update)
 
    a. SolverFactory
    b. `pyomo solve` command
    c. List of supported solvers
 
-6. Working with ConcreteModels
+6. Working with ConcreteModels * (spy dependencies)
 
-   a. Scripting Examples
+   a. Scripting Examples 
 
       i. Solving Pyomo models
       ii. Using data from Pandas
@@ -33,6 +36,7 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
       iv. Saving results
       v. Plotting results
       vi. Fixing/unfixing variables, deactivating/activating constraints
+      ** pandas, plotting
 
 7. Working with AbstractModels
 
@@ -44,24 +48,26 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
 
    b. BuildAction and BuildCheck
    c. The `pyomo` command
+   d. Advanced * (has TODO's in the text)
 
 8. Pyomo modeling extensions
 
-   a. Bilevel programming
+   a. Bilevel programming **
    b. Generalized disjunctive programming
    c. Dynamic optimization
    d. Stochastic programming 
-   e. MPEC
+   e. MPEC **
+   f. Network
 
 9. Tutorial Examples
 
    a. Link to Pyomo Gallery
    b. Link to notebooks from Jeff Kantor (?)
 
-10. Debugging your model, FAQ, and getting help
+10. Debugging your model, FAQ, and getting help **
 
-    a. How to interrogate a Pyomo model (tee=True, report timing, pprint, display, interactive Python and dir,  etc.)
-    b. FAQ
+    a. How to interrogate a Pyomo model (tee=True, report timing, pprint, display, interactive Python and dir,  etc.) **
+    b. FAQ **
 
        i. rules are not callback functions
        ii. solver not found
@@ -72,7 +78,7 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
        ii. Stack Overflow
        iii. Issues and PRs on Github
 
-11. Advanced Topics
+11. Advanced Topics **
 
     a. Kernel
     b. Persistent Solvers
@@ -102,11 +108,8 @@ This is a temporary wiki page for developers to see/edit the proposed new Sphinx
     a. Including external packages
     b. Distributing contributed packages with Pyomo
     c. Opening a PR: expectations and requirements
+    d. PR review process
+    e. Issue resolution
+    f. Coding standards
 
-15. Pyomo Standards and Software Management Process
-
-    a. PR review process
-    b. Issue resolution
-    c. Coding standards
-
-16. Bibliography
+15. Bibliography
