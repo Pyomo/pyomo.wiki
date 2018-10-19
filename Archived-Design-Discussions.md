@@ -1,0 +1,17 @@
+This is an archive of old Pyomo design discussions that have either been resolved or haven't had any new activity in the last 6 months. The details of these discussions can be found in the linked issues and closed issues can always be reopened if there is renewed interest.
+
+**Expressions**
+
+**Modeling Components**
+* [#34](https://github.com/Pyomo/pyomo/issues/34) Create a new component: MutableParam
+   * Create a new component to separate the semantics of mutable and immutable parameters
+* [#98](https://github.com/Pyomo/pyomo/issues/98) Simplified Model classes
+   * Make `ConcreteModel` and `AbstractModel` classes an even "thinner vaneer" over top of `Block`
+
+**Transformations**
+* [#273](https://github.com/Pyomo/pyomo/issues/273) Deprecate Model Transformations
+   * Proposes several old model transformations either be deprecated or be updated to use the new expression tree walkers
+
+**Solver Interfaces**
+
+**Testing and CI**
