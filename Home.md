@@ -1,1 +1,1 @@
-Welcome to the pyomo wiki!
+Welcome to the Pyomo Wiki!
