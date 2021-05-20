@@ -1,4 +1,4 @@
-![Pyomo book cover](https://www.springer.com/us/book/9783030689278)
+![Pyomo book cover](https://images.squarespace-cdn.com/content/v1/5492d7f4e4b00040889988bd/1620006112503-AJEJ51RLLIEQ47WQKHR5/ke17ZwdGBToddI8pDm48kAR7YGTBDuuo8YYW4NSYxuVZw-zPPgdn4jUwVcJE1ZvWhcwhEtWJXoshNdA9f1qD7Xj1nVWs2aaTtWBneO2WM-sBVZZC7m2ujDfc6KWVs7b0di1MVZKNfcehdexWXGLgbw/bookIII.jpg?format=300w)
 
 Third Edition of the book has been released and describes capabilities of the Pyomo 6.x series.
 
