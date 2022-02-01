@@ -29,11 +29,13 @@ This page compiles individual ideas for improving Pyomo's overall performance.  
 - [#1159](/Pyomo/pyomo/issues/1159): Matrix/Vector Representations 
 
 ## Packaging and distribution 
-- [#1178](/Pyomo/pyomo/issues/1178): Pyomo installation with Cython 
 
 ## Other 
 - [#1157](/Pyomo/pyomo/issues/1157): Profile Pyomo.DAE and identify bottlenecks
 - [#1156](/Pyomo/pyomo/issues/1156): Testing Performance 
+
+## Completed ideas
+- [#1178](/Pyomo/pyomo/issues/1178): Pyomo installation with Cython 
 
 ## Discussion
 
