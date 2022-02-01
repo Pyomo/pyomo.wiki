@@ -35,4 +35,9 @@ This page compiles individual ideas for improving Pyomo's overall performance.  
 - #1157: Profile Pyomo.DAE and identify bottlenecks
 - #1156: Testing Performance 
 
+## Discussion
 
+- 2 Nov 2020 (@bernalde)
+
+  From @bernalde: I just wanted to make you aware of this technical report recently published by independent researchers https://www.mii.lt/files/doc/lt/doktorantura/ataskaitine_konferencija/n009_ma_2020_jusevicius.pdf
+Contrary to what was shown in the JuMP paper, Pyomo is not trailing that badly behind other AMLs. They have a Github repository where they used the GAMS Model library to benchmark AMPL, GAMS, AIMMS, JuMP and Pyomo https://github.com/vaidasj/alg-mod-rev
