@@ -43,3 +43,13 @@ This page compiles individual ideas for improving Pyomo's overall performance.  
 
   I just wanted to make you aware of this technical report recently published by independent researchers https://www.mii.lt/files/doc/lt/doktorantura/ataskaitine_konferencija/n009_ma_2020_jusevicius.pdf
 Contrary to what was shown in the JuMP paper, Pyomo is not trailing that badly behind other AMLs. They have a Github repository where they used the GAMS Model library to benchmark AMPL, GAMS, AIMMS, JuMP and Pyomo https://github.com/vaidasj/alg-mod-rev
+
+- 7 Feb 2022 (@wehart)
+
+Other ideas that I'm not sure are reflected above
+* Standardization of matrix/vector expression syntax
+* Interfacing with POEK to accelerate expression management
+* Standardizing expression of compact expression templates, leveraging POEK/COEK for model generation
+* Methods to efficiently resolve problems after mutable parameters change
+* Export JSON/JPOF format for separate execution on embedded or HPC platforms
+* Integration with Pandas and NumPy to avoid data loading into Python
