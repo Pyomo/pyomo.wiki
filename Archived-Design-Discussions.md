@@ -7,6 +7,10 @@ This is an archive of old Pyomo design discussions that have either been resolve
    * Create a new component to separate the semantics of mutable and immutable parameters
 * [#98](https://github.com/Pyomo/pyomo/issues/98) Simplified Model classes
    * Make `ConcreteModel` and `AbstractModel` classes an even "thinner vaneer" over top of `Block`
+* [#313](https://github.com/Pyomo/pyomo/issues/313) Support for symphony solve
+   * Add symphony solver support for parallel optimization
+* [#1096](https://github.com/Pyomo/pyomo/issues/1096) Add interface to OSQP
+   * Add support for OSQP solver
 
 **Transformations**
 * [#273](https://github.com/Pyomo/pyomo/issues/273) Deprecate Model Transformations
