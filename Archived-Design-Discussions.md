@@ -1,6 +1,6 @@
 This is an archive of old Pyomo design discussions that have either been resolved or haven't had any new activity in the last 6 months. The details of these discussions can be found in the linked issues and closed issues can always be reopened if there is renewed interest.
 
-**Expressions**
+**Expression System**
 * [#2329](https://github.com/Pyomo/pyomo/pull/2329) Add a QuadraticExpression Node
 
 **Modeling Components**
