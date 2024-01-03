@@ -3,6 +3,7 @@ This is an archive of old Pyomo design discussions that have either been resolve
 **Data Portal**
 * [#257](https://github.com/Pyomo/pyomo/issues/257) dat file parser unhelpful error message
 * [#258](https://github.com/Pyomo/pyomo/issues/258) dat file parser unhelpful error message
+* [#283](https://github.com/Pyomo/pyomo/issues/283) Allow file objects as a valid DataPortal
 * [#461](https://github.com/Pyomo/pyomo/issues/461) ValueError when using "select" argument
 * [#1083](https://github.com/Pyomo/pyomo/issues/1083) DataPortal empty index error
 * [#1119](https://github.com/Pyomo/pyomo/issues/1119) set_array for 3-tuple
@@ -20,7 +21,8 @@ This is an archive of old Pyomo design discussions that have either been resolve
    * Create a new component to separate the semantics of mutable and immutable parameters
 * [#98](https://github.com/Pyomo/pyomo/issues/98) Simplified Model classes
    * Make `ConcreteModel` and `AbstractModel` classes an even "thinner vaneer" over top of `Block`
-* [#283](https://github.com/Pyomo/pyomo/issues/283) Allow file objects as a valid DataPortal
+* [#407](https://github.com/Pyomo/pyomo/issues/407) Model-wide declaration order
+   * Model/global declaration order discussion
 
 **Transformations**
 * [#273](https://github.com/Pyomo/pyomo/issues/273) Deprecate Model Transformations
