@@ -30,6 +30,7 @@ This is an archive of old Pyomo design discussions that have either been resolve
 * [#918](https://github.com/Pyomo/pyomo/issues/918) Use `super()` for Component initialization 
 * [#1072](https://github.com/Pyomo/pyomo/issues/1072) Inconsistency asking a Block to find itself
   * Add `relative_to` to `find_component`
+* [#1104](https://github.com/Pyomo/pyomo/issues/1104) Parallelize the construction of constraints & co. of abstract models 
 
 **Transformations**
 * [#273](https://github.com/Pyomo/pyomo/issues/273) Deprecate Model Transformations
