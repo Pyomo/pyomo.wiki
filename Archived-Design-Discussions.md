@@ -12,6 +12,7 @@ This is an archive of old Pyomo design discussions that have either been resolve
 
 **Expression System**
 * [#2329](https://github.com/Pyomo/pyomo/pull/2329) Add a QuadraticExpression Node
+* [#416](https://github.com/Pyomo/pyomo/issues/416) Review logic/expectations for management of named expressions
 
 **Kernel**
 * [#341](https://github.com/Pyomo/pyomo/issues/341) Design Documentation for Kernel
