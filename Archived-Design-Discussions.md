@@ -26,6 +26,7 @@ This is an archive of old Pyomo design discussions that have either been resolve
    * Make `ConcreteModel` and `AbstractModel` classes an even "thinner vaneer" over top of `Block`
 * [#407](https://github.com/Pyomo/pyomo/issues/407) Model-wide declaration order
    * Model/global declaration order discussion
+* [#918](https://github.com/Pyomo/pyomo/issues/918) Use `super()` for Component initialization 
 
 **Transformations**
 * [#273](https://github.com/Pyomo/pyomo/issues/273) Deprecate Model Transformations
