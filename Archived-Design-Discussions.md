@@ -8,6 +8,7 @@ This is an archive of old Pyomo design discussions that have either been resolve
    * Create a new component to separate the semantics of mutable and immutable parameters
 * [#98](https://github.com/Pyomo/pyomo/issues/98) Simplified Model classes
    * Make `ConcreteModel` and `AbstractModel` classes an even "thinner vaneer" over top of `Block`
+* [#283](https://github.com/Pyomo/pyomo/issues/283) Allow file objects as a valid DataPortal
 
 **Transformations**
 * [#273](https://github.com/Pyomo/pyomo/issues/273) Deprecate Model Transformations
