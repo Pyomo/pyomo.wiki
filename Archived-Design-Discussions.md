@@ -27,6 +27,8 @@ This is an archive of old Pyomo design discussions that have either been resolve
 * [#407](https://github.com/Pyomo/pyomo/issues/407) Model-wide declaration order
    * Model/global declaration order discussion
 * [#918](https://github.com/Pyomo/pyomo/issues/918) Use `super()` for Component initialization 
+* [#1072](https://github.com/Pyomo/pyomo/issues/1072) Inconsistency asking a Block to find itself
+  * Add `relative_to` to `find_component`
 
 **Transformations**
 * [#273](https://github.com/Pyomo/pyomo/issues/273) Deprecate Model Transformations
