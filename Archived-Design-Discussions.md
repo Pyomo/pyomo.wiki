@@ -1,7 +1,19 @@
 This is an archive of old Pyomo design discussions that have either been resolved or haven't had any new activity in the last 6 months. The details of these discussions can be found in the linked issues and closed issues can always be reopened if there is renewed interest.
 
+**Data Portal**
+* [#257](https://github.com/Pyomo/pyomo/issues/257) dat file parser unhelpful error message
+* [#258](https://github.com/Pyomo/pyomo/issues/258) dat file parser unhelpful error message
+* [#461](https://github.com/Pyomo/pyomo/issues/461) ValueError when using "select" argument
+* [#1083](https://github.com/Pyomo/pyomo/issues/1083) DataPortal empty index error
+* [#1119](https://github.com/Pyomo/pyomo/issues/1119) set_array for 3-tuple
+* [#1573](https://github.com/Pyomo/pyomo/issues/1573) Data Command default
+# [#2014](https://github.com/Pyomo/pyomo/issues/2014) Regression: `inf` no longer supported
+
 **Expression System**
 * [#2329](https://github.com/Pyomo/pyomo/pull/2329) Add a QuadraticExpression Node
+
+**Kernel**
+* [#341](https://github.com/Pyomo/pyomo/issues/341) Design Documentation for Kernel
 
 **Modeling Components**
 * [#34](https://github.com/Pyomo/pyomo/issues/34) Create a new component: MutableParam
