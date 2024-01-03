@@ -37,3 +37,4 @@ This is an archive of old Pyomo design discussions that have either been resolve
    * Add support for OSQP solver
 
 **Testing and CI**
+* [#415](https://github.com/Pyomo/pyomo/issues/415) Automate tests for cythonized files
