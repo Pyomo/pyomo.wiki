@@ -7,7 +7,7 @@ This is an archive of old Pyomo design discussions that have either been resolve
 * [#1083](https://github.com/Pyomo/pyomo/issues/1083) DataPortal empty index error
 * [#1119](https://github.com/Pyomo/pyomo/issues/1119) set_array for 3-tuple
 * [#1573](https://github.com/Pyomo/pyomo/issues/1573) Data Command default
-# [#2014](https://github.com/Pyomo/pyomo/issues/2014) Regression: `inf` no longer supported
+* [#2014](https://github.com/Pyomo/pyomo/issues/2014) Regression: `inf` no longer supported
 
 **Expression System**
 * [#2329](https://github.com/Pyomo/pyomo/pull/2329) Add a QuadraticExpression Node
