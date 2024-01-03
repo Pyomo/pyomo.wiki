@@ -6,6 +6,7 @@ This is an archive of old Pyomo design discussions that have either been resolve
 * [#283](https://github.com/Pyomo/pyomo/issues/283) Allow file objects as a valid DataPortal
 * [#461](https://github.com/Pyomo/pyomo/issues/461) ValueError when using "select" argument
 * [#1083](https://github.com/Pyomo/pyomo/issues/1083) DataPortal empty index error
+* [#1110](https://github.com/Pyomo/pyomo/issues/1100) Allow pint units in the input dictionary for AbstractModels
 * [#1119](https://github.com/Pyomo/pyomo/issues/1119) set_array for 3-tuple
 * [#1573](https://github.com/Pyomo/pyomo/issues/1573) Data Command default
 * [#2014](https://github.com/Pyomo/pyomo/issues/2014) Regression: `inf` no longer supported
