@@ -1,4 +1,4 @@
-This is an archive of old Pyomo design discussions that have either been resolved or haven't had any new activity in the last 6 months. The details of these discussions can be found in the linked issues and closed issues can always be reopened if there is renewed interest.
+This is an archive of old Pyomo design discussions and issues that have been closed as "not planned" without being fully resolved. There are lots of great ideas in these issues but given limited resources and developer time these are items we don't plan to address. This list can also be accessed from the GitHub issue list by filtering closed issues with the "not planned" label. The linked issues can always be reopened if there is renewed interest.
 
 **Data Portal**
 * [#257](https://github.com/Pyomo/pyomo/issues/257) dat file parser unhelpful error message
