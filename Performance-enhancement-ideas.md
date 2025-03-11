@@ -51,5 +51,5 @@ Other ideas that I'm not sure are reflected above
 * Interfacing with POEK to accelerate expression management
 * Standardizing expression of compact expression templates, leveraging POEK/COEK for model generation
 * Methods to efficiently resolve problems after mutable parameters change
-* Export JSON/JPOF format for separate execution on embedded or HPC platforms
+* Export JSON/JPOF format for separate execution on embedded or HPC platforms (This is supported in the COEK software now.)
 * Integration with Pandas and NumPy to avoid data loading into Python
